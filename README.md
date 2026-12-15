@@ -1,3 +1,4 @@
+[中文版 / 简体中文](README.zh-CN.md)
 # Twitter Scraper - X Scraper: The Practical Gotchas Guide
 
 > An independent, community-written guide for `apidojo/tweet-scraper`.
